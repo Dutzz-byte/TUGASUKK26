@@ -59,10 +59,6 @@ footer .cols{margin:0;padding-block:64px 36px}footer .cols>div{border-color:#fff
 .by{font:1.15rem var(--display);letter-spacing:.06em;margin-top:6px}
 @media(max-width:760px){.hero,.two,form{grid-template-columns:1fr}.hero{padding-block:40px;gap:32px}.gal{grid-template-columns:1fr 1fr}section{padding-block:56px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-.link{font:inherit;background:none;border:0;padding:0;margin-top:8px;color:inherit;text-decoration:underline;cursor:pointer}
-#login{color:var(--fg);text-align:left;grid-template-columns:1fr 1fr auto;align-items:end;margin:0 auto 20px;max-width:760px}
-#login p{grid-column:1/-1;color:var(--danger)}
-@media(max-width:760px){#login{grid-template-columns:1fr}}
   </style>
  </head>
  <body>
@@ -348,28 +344,10 @@ footer .cols{margin:0;padding-block:64px 36px}footer .cols>div{border-color:#fff
     </div>
    </div>
    <div class="wrap fine">
-    <form hidden="" id="login">
-     <label>
-      Email
-      <input autocomplete="username" id="email" required="" type="email"/>
-     </label>
-     <label>
-      Kata sandi
-      <input autocomplete="current-password" id="sandi" required="" type="password"/>
-     </label>
-     <button class="btn">
-      Masuk
-     </button>
-     <p id="loginMsg" role="alert">
-     </p>
-    </form>
     &copy; 2026 FOODY
     <p class="by">
      Created by Ardy XI TJK2
     </p>
-    <button class="link" hidden="" id="auth" type="button">
-     Masuk pengelola
-    </button>
     <p class="credit">
      Foto: Wikimedia Commons &mdash;
      <a href="https://commons.wikimedia.org/wiki/File:Tumpeng_Nasi_Kuning.jpg" rel="noopener" target="_blank">
@@ -411,7 +389,7 @@ const SUPABASE_KEY="sb_publishable_pnj3oHBPm0Yl_AXKd4uFZw_0xBizj71"; // anon / p
 const pakaiDB=!SUPABASE_URL.startsWith("ISI_")&&!SUPABASE_KEY.startsWith("ISI_");
 const $=id=>document.getElementById(id),KEY="foody-produk";
 const AWAL=[["Nasi Goreng FOODY","Nasi goreng berbumbu khas dengan pelengkap segar.",25000,"https://commons.wikimedia.org/wiki/Special:FilePath/Nasi_goreng_indonesia.jpg?width=900"],["Sate Ayam","Sate ayam bakar dengan bumbu kacang.",28000,"https://commons.wikimedia.org/wiki/Special:FilePath/Sate_Ayam_Madura.jpg?width=900"],["Rendang Daging","Daging sapi dimasak perlahan dengan rempah.",35000,"https://commons.wikimedia.org/wiki/Special:FilePath/Rendang_daging_sapi_asli_Padang.JPG?width=900"],["Gado-Gado","Sayuran segar dengan saus kacang.",20000,"https://commons.wikimedia.org/wiki/Special:FilePath/Gado_gado_jakarta.jpg?width=900"],["Es Dawet","Dawet dingin dengan santan dan gula merah.",12000,"https://commons.wikimedia.org/wiki/Special:FilePath/Es_Dawet.jpg?width=900"]].map((a,i)=>({id:i+1,nama:a[0],desk:a[1],harga:a[2],foto:a[3]}));
-let data=pakaiDB?[]:AWAL,pending=null,boleh=!pakaiDB,sb=null,termuat=!pakaiDB;
+let data=pakaiDB?[]:AWAL,pending=null,boleh=true,sb=null,termuat=!pakaiDB;
 if(!pakaiDB)try{const s=JSON.parse(localStorage.getItem(KEY));if(Array.isArray(s))data=s}catch(e){}
 function el(t,c,x){const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
 function simpan(baru){try{localStorage.setItem(KEY,JSON.stringify(baru))}catch(e){$("msg").textContent="Penyimpanan browser penuh atau diblokir. Hapus produk lama atau pakai browser lain.";return false}data=baru;return true}
@@ -460,15 +438,6 @@ async function hapus(p){
 }
 function mulaiDB(){
  sb=window.supabase.createClient(SUPABASE_URL,SUPABASE_KEY);
- let masuk=false;
- $("auth").hidden=false;
- $("auth").onclick=()=>{if(masuk)sb.auth.signOut();else $("login").hidden=!$("login").hidden};
- $("login").onsubmit=async e=>{e.preventDefault();$("loginMsg").textContent="";const r=await sb.auth.signInWithPassword({email:$("email").value.trim(),password:$("sandi").value});if(r.error)$("loginMsg").textContent="Gagal masuk. Periksa email dan kata sandi.";else $("login").reset()};
- sb.auth.onAuthStateChange((_e,ses)=>setTimeout(async()=>{
-  masuk=!!ses;boleh=masuk&&(await sb.rpc("foody_is_editor")).data===true;pending=null;
-  $("auth").textContent=masuk?"Keluar":"Masuk pengelola";if(masuk)$("login").hidden=true;
-  $("msg").textContent=masuk&&!boleh?"Akun ini belum terdaftar sebagai pengelola.":"";render();
- },0));
  muat().catch(()=>{$("msg").textContent="Produk tidak bisa dimuat. Periksa pengaturan Supabase."});
 }
 render();
