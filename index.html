@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FOODY | Company Profile</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Karla:wghthttps://commons.wikimedia.org/wiki/Special:FilePath/Rendang_daging_sapi_asli_Padang.JPG?width=90000;500;700&display=swap">
+<style>
+:root{--bg:#fbfbf9;--soft:#f0f1ec;--fg:#1d211c;--muted:#646a60;--line:#dcded5;--accent:#4d5b2f;--dark:#232a1b;--danger:#9b2c2c;--display:"Marcellus",Georgia,serif;--body:"Karla",system-ui,sans-serif;color-scheme:light}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.7 var(--body)}
+[hidden]{display:none!important}
+.wrap{max-width:1080px;margin:0 auto;padding-inline:20px}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.2;margin:0;text-wrap:balance}
+h2{font-size:clamp(1.9rem,4vw,2.6rem)}h3{font-size:1.3rem}
+p{margin:0}a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+header{border-bottom:1px solid var(--line)}
+nav{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;padding-block:20px}
+.logo{font:1.7rem var(--display);letter-spacing:.2em}
+nav div{display:flex;gap:22px;flex-wrap:wrap}nav a{text-decoration:none;font-size:.95rem}nav a:hover{color:var(--accent);text-decoration:underline}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;padding-block:64px}
+.hero>*,.two>*{min-width:0}
+.hero h1{font-size:clamp(2.4rem,6vw,4.2rem)}
+.hero p{margin:20px 0 28px;color:var(--muted);font-size:1.1rem;max-width:44ch}
+.photo{width:100%;height:100%;object-fit:cover;background:var(--soft);display:block;color:var(--muted)}
+.frame{aspect-ratio:4/5;max-height:520px;width:100%;overflow:hidden;border-radius:200px 200px 4px 4px;background:var(--soft)}
+.frame.flat{aspect-ratio:4/3;border-radius:4px}
+.btn{font:700 .95rem var(--body);padding:12px 24px;border:1px solid var(--accent);background:var(--accent);color:#fff;border-radius:3px;cursor:pointer;text-decoration:none;display:inline-block}
+.btn.ghost{background:transparent;color:var(--accent)}
+section{padding-block:80px}.soft{background:var(--soft)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.two p{margin-top:16px;color:var(--muted)}
+.center{text-align:center}.center>p{color:var(--muted);margin:10px auto 0;max-width:56ch}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:32px;margin-top:42px}
+.cols>div{border-top:1px solid var(--fg);padding-top:18px}.cols p,.cols ul{color:var(--muted);margin-top:8px}.cols ul{padding-left:18px}
+.head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap}
+form{background:#fff;border:1px solid var(--line);padding:22px;margin-top:26px;display:grid;grid-template-columns:2fr 1fr;gap:16px}
+label{display:grid;gap:6px;font-weight:700;font-size:.88rem;min-width:0}.full{grid-column:1/-1}
+input{font:1rem var(--body);width:100%;padding:11px;border:1px solid var(--line);border-radius:3px;background:var(--bg);color:var(--fg)}
+.act{display:flex;gap:10px;flex-wrap:wrap}
+#msg{color:var(--danger);font-weight:700;margin-top:14px}
+#list{list-style:none;padding:0;margin:36px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:36px 26px}
+#list li{display:flex;flex-direction:column;min-width:0;overflow-wrap:anywhere}
+.pic{aspect-ratio:4/3;overflow:hidden;background:var(--soft);margin-bottom:16px;border-radius:3px}
+.row{display:flex;justify-content:space-between;gap:4px 12px;flex-wrap:wrap;align-items:baseline}
+.price{font-weight:700;color:var(--accent);font-variant-numeric:tabular-nums}
+#list p{color:var(--muted);font-size:.95rem;margin:6px 0 12px;flex:1}
+.del{align-self:flex-start;font:700 .85rem var(--body);background:none;border:1px solid var(--line);color:var(--danger);padding:7px 16px;border-radius:3px;cursor:pointer}
+.del.sure{background:var(--danger);border-color:var(--danger);color:#fff}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px}.gal div{aspect-ratio:1;overflow:hidden;background:var(--soft);min-width:0}
+details{border-bottom:1px solid var(--line);padding-block:16px;max-width:760px;margin-inline:auto}summary{cursor:pointer;font:1.15rem var(--display)}details p{color:var(--muted);margin-top:8px}
+footer{background:var(--dark);color:#eef0e6}
+footer .cols{margin:0;padding-block:64px 36px}footer .cols>div{border-color:#ffffff40}footer .cols p{color:#cdd2c0}
+.fine{border-top:1px solid #ffffff26;padding-block:22px;text-align:center;font-size:.9rem}
+.credit{font-size:.75rem;color:#aab09d;margin-top:8px;overflow-wrap:anywhere}
+.by{font:1.15rem var(--display);letter-spacing:.06em;margin-top:6px}
+@media(max-width:760px){.hero,.two,form{grid-template-columns:1fr}.hero{padding-block:40px;gap:32px}.gal{grid-template-columns:1fr 1fr}section{padding-block:56px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.link{font:inherit;background:none;border:0;padding:0;margin-top:8px;color:inherit;text-decoration:underline;cursor:pointer}
+#login{color:var(--fg);text-align:left;grid-template-columns:1fr 1fr auto;align-items:end;margin:0 auto 20px;max-width:760px}
+#login p{grid-column:1/-1;color:var(--danger)}
+@media(max-width:760px){#login{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><nav class="wrap"><span class="logo">FOODY</span><div><a href="#tentang">Tentang</a><a href="#visi">Visi Misi</a><a href="#layanan">Layanan</a><a href="#produk">Produk</a><a href="#galeri">Galeri</a><a href="#kontak">Kontak</a></div></nav></header>
+<main>
+<div class="wrap hero">
+ <div><h1>Rasa rumahan, disajikan dengan anggun.</h1><p>FOODY adalah perusahaan makanan yang menghadirkan masakan Nusantara dari bahan segar, diolah bersih, dan disajikan dengan sepenuh hati.</p><a class="btn" href="#produk">Lihat produk</a></div>
+ <div class="frame"><img class="photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Tumpeng_Nasi_Kuning.jpg?width=900" alt="Tumpeng nasi kuning"></div>
+</div>
+
+<section id="tentang" class="soft"><div class="wrap two">
+ <div class="frame flat"><img class="photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Nasi_Tumpeng.jpg?width=900" alt="Nasi tumpeng"></div>
+ <div><h2>Tentang FOODY</h2><p>FOODY berawal dari keyakinan sederhana bahwa makanan enak mampu mendekatkan orang. Kami mengangkat resep Nusantara dan menyajikannya dengan tampilan yang rapi serta rasa yang konsisten.</p><p>Kami melayani pelanggan perorangan, keluarga, sekolah, hingga kantor, mulai dari satu porsi sampai pesanan acara.</p></div>
+</div></section>
+
+<section id="visi"><div class="wrap center"><h2>Visi, misi, dan nilai</h2>
+ <div class="cols" style="text-align:left">
+  <div><h3>Visi</h3><p>Menjadi perusahaan makanan tepercaya yang membawa cita rasa Nusantara ke lebih banyak meja.</p></div>
+  <div><h3>Misi</h3><ul><li>Menggunakan bahan segar dan berkualitas.</li><li>Menjaga kebersihan di setiap proses.</li><li>Memberi pelayanan yang ramah dan tepat waktu.</li><li>Mendukung pemasok lokal.</li></ul></div>
+  <div><h3>Nilai kami</h3><p>Jujur pada bahan, teliti pada rasa, dan menghargai setiap pelanggan.</p></div>
+ </div></div></section>
+
+<section id="layanan" class="soft"><div class="wrap center"><h2>Layanan</h2>
+ <div class="cols" style="text-align:left">
+  <div><h3>Pesan antar</h3><p>Hidangan dikemas rapi dan dikirim ke rumah atau kantor.</p></div>
+  <div><h3>Katering acara</h3><p>Paket untuk syukuran, rapat, ulang tahun, dan kegiatan sekolah.</p></div>
+  <div><h3>Nasi kotak &amp; tumpeng</h3><p>Pilihan praktis dengan isi yang bisa disesuaikan.</p></div>
+ </div></div></section>
+
+<section id="produk"><div class="wrap">
+ <div class="head"><h2>Produk kami</h2><button class="btn" id="open" type="button">+ Tambah produk</button></div>
+ <form id="form" hidden novalidate>
+  <label>Nama produk<input id="nama" maxlength="60"></label>
+  <label>Harga (Rp)<input id="harga" type="number" min="0" step="500"></label>
+  <label class="full">Deskripsi<input id="desk" maxlength="140"></label>
+  <label class="full">Foto produk (wajib)<input id="foto" type="file" accept="image/*"></label>
+  <div class="full act"><button class="btn" id="save">Simpan produk</button><button class="btn ghost" type="button" id="cancel">Batal</button></div>
+ </form>
+ <p id="msg" role="alert"></p>
+ <ul id="list"></ul>
+ <p id="empty" hidden>Belum ada produk. Klik “+ Tambah produk” untuk mengisi.</p>
+</div></section>
+
+<section id="galeri" class="soft"><div class="wrap center"><h2>Galeri</h2><p>Sebagian hidangan khas Nusantara.</p>
+ <div class="gal"><div><img class="photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Nasi_goreng_indonesia.jpg?width=900" alt="Nasi goreng"></div><div><img class="photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Sate_Ayam_Madura.jpg?width=900" alt="Sate ayam"></div><div><img class="photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Rendang_daging_sapi_asli_Padang.JPG?width=900" alt="Rendang"></div><div><img class="photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Gado_gado_jakarta.jpg?width=900" alt="Gado-gado"></div><div><img class="photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Es_Dawet.jpg?width=900" alt="Es dawet"></div><div><img class="photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Tumpeng_Nasi_Kuning.jpg?width=900" alt="Tumpeng"></div></div>
+</div></section>
+
+<section><div class="wrap"><h2 class="center">Pertanyaan umum</h2><div style="margin-top:30px">
+ <details><summary>Bagaimana cara memesan?</summary><p>Pilih produk, lalu hubungi kami lewat kontak di bawah.</p></details>
+ <details><summary>Apakah melayani pesanan jumlah besar?</summary><p>Ya. Sebaiknya pesan beberapa hari sebelum acara.</p></details>
+ <details><summary>Apakah isi paket bisa disesuaikan?</summary><p>Bisa, sampaikan kebutuhan Anda saat memesan.</p></details>
+</div></div></section>
+</main>
+<footer id="kontak">
+ <div class="wrap cols">
+  <div><h3>FOODY</h3><p>Rasa rumahan, disajikan dengan anggun.</p></div>
+  <div><h3>Alamat</h3><p>[Alamat perusahaan]<br>Senin–Sabtu, 08.00–20.00</p></div>
+  <div><h3>Kontak</h3><p>[Nomor WhatsApp]<br>[Email]<br>[Instagram]</p></div>
+ </div>
+ <div class="wrap fine"><form id="login" hidden>
+  <label>Email<input id="email" type="email" autocomplete="username" required></label>
+  <label>Kata sandi<input id="sandi" type="password" autocomplete="current-password" required></label>
+  <button class="btn">Masuk</button><p id="loginMsg" role="alert"></p></form>
+ © 2026 FOODY<p class="by">Created by Ardy XI TJK2</p><button class="link" id="auth" type="button" hidden>Masuk pengelola</button><p class="credit">Foto: Wikimedia Commons — <a href="https://commons.wikimedia.org/wiki/File:Tumpeng_Nasi_Kuning.jpg" target="_blank" rel="noopener">Tumpeng Nasi Kuning</a> · <a href="https://commons.wikimedia.org/wiki/File:Nasi_Tumpeng.jpg" target="_blank" rel="noopener">Nasi Tumpeng</a> · <a href="https://commons.wikimedia.org/wiki/File:Nasi_goreng_indonesia.jpg" target="_blank" rel="noopener">Nasi goreng indonesia</a> · <a href="https://commons.wikimedia.org/wiki/File:Sate_Ayam_Madura.jpg" target="_blank" rel="noopener">Sate Ayam Madura</a> · <a href="https://commons.wikimedia.org/wiki/File:Rendang_daging_sapi_asli_Padang.JPG" target="_blank" rel="noopener">Rendang daging sapi asli Padang</a> · <a href="https://commons.wikimedia.org/wiki/File:Gado_gado_jakarta.jpg" target="_blank" rel="noopener">Gado gado jakarta</a> · <a href="https://commons.wikimedia.org/wiki/File:Es_Dawet.jpg" target="_blank" rel="noopener">Es Dawet</a></p></div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script>
+/* ===== ISI DUA BARIS INI (Supabase > Project Settings > API) ===== */
+const SUPABASE_URL="ISI_PROJECT_URL";
+const SUPABASE_KEY="ISI_ANON_PUBLIC_KEY"; // anon / publishable, JANGAN service_role
+const pakaiDB=!SUPABASE_URL.startsWith("ISI_")&&!SUPABASE_KEY.startsWith("ISI_");
+const $=id=>document.getElementById(id),KEY="foody-produk";
+const AWAL=[["Nasi Goreng FOODY","Nasi goreng berbumbu khas dengan pelengkap segar.",25000,"https://commons.wikimedia.org/wiki/Special:FilePath/Nasi_goreng_indonesia.jpg?width=900"],["Sate Ayam","Sate ayam bakar dengan bumbu kacang.",28000,"https://commons.wikimedia.org/wiki/Special:FilePath/Sate_Ayam_Madura.jpg?width=900"],["Rendang Daging","Daging sapi dimasak perlahan dengan rempah.",35000,"https://commons.wikimedia.org/wiki/Special:FilePath/Rendang_daging_sapi_asli_Padang.JPG?width=900"],["Gado-Gado","Sayuran segar dengan saus kacang.",20000,"https://commons.wikimedia.org/wiki/Special:FilePath/Gado_gado_jakarta.jpg?width=900"],["Es Dawet","Dawet dingin dengan santan dan gula merah.",12000,"https://commons.wikimedia.org/wiki/Special:FilePath/Es_Dawet.jpg?width=900"]].map((a,i)=>({id:i+1,nama:a[0],desk:a[1],harga:a[2],foto:a[3]}));
+let data=pakaiDB?[]:AWAL,pending=null,boleh=!pakaiDB,sb=null,termuat=!pakaiDB;
+if(!pakaiDB)try{const s=JSON.parse(localStorage.getItem(KEY));if(Array.isArray(s))data=s}catch(e){}
+function el(t,c,x){const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function simpan(baru){try{localStorage.setItem(KEY,JSON.stringify(baru))}catch(e){$("msg").textContent="Penyimpanan browser penuh atau diblokir. Hapus produk lama atau pakai browser lain.";return false}data=baru;return true}
+function render(){
+ $("list").replaceChildren(...data.map(p=>{
+  const li=el("li"),pic=el("div","pic"),img=el("img","photo"),row=el("div","row");
+  img.src=p.foto;img.alt=p.nama;pic.append(img);
+  row.append(el("h3","",p.nama),el("span","price","Rp "+Number(p.harga).toLocaleString("id-ID")));
+  const d=el("button","del"+(pending===p.id?" sure":""),pending===p.id?"Klik lagi untuk menghapus":"Hapus");
+  d.type="button";d.onclick=async()=>{if(pending!==p.id){pending=p.id;render();return}pending=null;d.disabled=true;$("msg").textContent="";try{await hapus(p)}catch(x){$("msg").textContent="Produk belum terhapus. Coba lagi."}render()};
+  li.append(pic,row,el("p","",p.desk));if(boleh)li.append(d);return li;
+ }));
+ $("open").hidden=!boleh;if(!boleh)$("form").hidden=true;
+ $("empty").hidden=!termuat||data.length>0;$("empty").textContent=boleh?"Belum ada produk. Klik “+ Tambah produk” untuk mengisi.":"Produk segera hadir.";
+}
+function kecilkan(file){return new Promise((ok,no)=>{const u=URL.createObjectURL(file),i=new Image();i.onload=()=>{const s=Math.min(1,800/Math.max(i.width,i.height)),c=document.createElement("canvas");c.width=i.width*s;c.height=i.height*s;const x=c.getContext("2d");x.fillStyle="#fff";x.fillRect(0,0,c.width,c.height);x.drawImage(i,0,0,c.width,c.height);URL.revokeObjectURL(u);ok(c.toDataURL("image/jpeg",.75))};i.onerror=no;i.src=u})}
+$("open").onclick=()=>{$("form").hidden=false;$("nama").focus()};
+$("cancel").onclick=()=>{$("form").reset();$("form").hidden=true;$("msg").textContent=""};
+$("form").onsubmit=async e=>{
+ e.preventDefault();const nama=$("nama").value.trim(),h=$("harga").value,f=$("foto").files[0],m=$("msg");
+ if(!nama){m.textContent="Isi nama produk.";return}
+ if(h===""||Number(h)<0){m.textContent="Isi harga dengan angka.";return}
+ if(!f){m.textContent="Pilih foto produk.";return}
+ m.textContent="";$("save").disabled=true;
+ let foto;
+ try{foto=await kecilkan(f)}catch(x){m.textContent="Foto tidak bisa dibaca. Pakai file JPG atau PNG.";$("save").disabled=false;return}
+ try{if(await tambah({nama,harga:Math.round(Number(h)),desk:$("desk").value.trim()},foto)){$("form").reset();$("form").hidden=true;render()}}
+ catch(x){m.textContent="Produk belum tersimpan. Coba lagi."}
+ $("save").disabled=false;
+};
+const cek=r=>{if(r.error)throw r.error;return r.data};
+async function muat(){data=cek(await sb.from("foody_produk").select("*").order("id"));termuat=true;render()}
+async function tambah(p,foto){
+ if(!pakaiDB)return simpan([...data,{...p,id:Date.now(),foto}]);
+ const path=Date.now()+".jpg",blob=await (await fetch(foto)).blob(),box=sb.storage.from("foody-foto");
+ cek(await box.upload(path,blob,{contentType:"image/jpeg"}));
+ const r=await sb.from("foody_produk").insert({...p,foto:box.getPublicUrl(path).data.publicUrl,foto_path:path});
+ if(r.error){await box.remove([path]);throw r.error}
+ await muat().catch(()=>{$("msg").textContent="Tersimpan. Muat ulang halaman untuk melihatnya."});return true;
+}
+async function hapus(p){
+ if(!pakaiDB){simpan(data.filter(x=>x.id!==p.id));return}
+ if(!cek(await sb.from("foody_produk").delete().eq("id",p.id).select()).length)throw new Error("ditolak");
+ if(p.foto_path)await sb.storage.from("foody-foto").remove([p.foto_path]);
+ data=data.filter(x=>x.id!==p.id);
+}
+function mulaiDB(){
+ sb=window.supabase.createClient(SUPABASE_URL,SUPABASE_KEY);
+ let masuk=false;
+ $("auth").hidden=false;
+ $("auth").onclick=()=>{if(masuk)sb.auth.signOut();else $("login").hidden=!$("login").hidden};
+ $("login").onsubmit=async e=>{e.preventDefault();$("loginMsg").textContent="";const r=await sb.auth.signInWithPassword({email:$("email").value.trim(),password:$("sandi").value});if(r.error)$("loginMsg").textContent="Gagal masuk. Periksa email dan kata sandi.";else $("login").reset()};
+ sb.auth.onAuthStateChange((_e,ses)=>setTimeout(async()=>{
+  masuk=!!ses;boleh=masuk&&(await sb.rpc("foody_is_editor")).data===true;pending=null;
+  $("auth").textContent=masuk?"Keluar":"Masuk pengelola";if(masuk)$("login").hidden=true;
+  $("msg").textContent=masuk&&!boleh?"Akun ini belum terdaftar sebagai pengelola.":"";render();
+ },0));
+ muat().catch(()=>{$("msg").textContent="Produk tidak bisa dimuat. Periksa pengaturan Supabase."});
+}
+render();
+if(pakaiDB){if(window.supabase)mulaiDB();else $("msg").textContent="Produk tidak bisa dimuat. Muat ulang halaman."}
+</script>
+</body>
+</html>
