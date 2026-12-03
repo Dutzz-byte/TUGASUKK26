@@ -406,8 +406,8 @@ footer .cols{margin:0;padding-block:64px 36px}footer .cols>div{border-color:#fff
   </script>
   <script>
    /* ===== ISI DUA BARIS INI (Supabase > Project Settings > API) ===== */
-const SUPABASE_URL="ISI_PROJECT_URL";
-const SUPABASE_KEY="ISI_ANON_PUBLIC_KEY"; // anon / publishable, JANGAN service_role
+const SUPABASE_URL="https://exfavjpizsjmxeeapetz.supabase.co";
+const SUPABASE_KEY="sb_publishable_pnj3oHBPm0Yl_AXKd4uFZw_0xBizj71"; // anon / publishable, JANGAN service_role
 const pakaiDB=!SUPABASE_URL.startsWith("ISI_")&&!SUPABASE_KEY.startsWith("ISI_");
 const $=id=>document.getElementById(id),KEY="foody-produk";
 const AWAL=[["Nasi Goreng FOODY","Nasi goreng berbumbu khas dengan pelengkap segar.",25000,"https://commons.wikimedia.org/wiki/Special:FilePath/Nasi_goreng_indonesia.jpg?width=900"],["Sate Ayam","Sate ayam bakar dengan bumbu kacang.",28000,"https://commons.wikimedia.org/wiki/Special:FilePath/Sate_Ayam_Madura.jpg?width=900"],["Rendang Daging","Daging sapi dimasak perlahan dengan rempah.",35000,"https://commons.wikimedia.org/wiki/Special:FilePath/Rendang_daging_sapi_asli_Padang.JPG?width=900"],["Gado-Gado","Sayuran segar dengan saus kacang.",20000,"https://commons.wikimedia.org/wiki/Special:FilePath/Gado_gado_jakarta.jpg?width=900"],["Es Dawet","Dawet dingin dengan santan dan gula merah.",12000,"https://commons.wikimedia.org/wiki/Special:FilePath/Es_Dawet.jpg?width=900"]].map((a,i)=>({id:i+1,nama:a[0],desk:a[1],harga:a[2],foto:a[3]}));
